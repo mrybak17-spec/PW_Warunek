@@ -1,0 +1,34 @@
+%import common.WS
+%ignore WS
+
+%ignore "?"
+%ignore "!"
+
+start: classes_question
+     | reserve_command
+     | cancel_command
+     | help_question
+     | greeting
+
+WHAT: "what are" | "what is" | "show" | "list"
+MY: "my"
+DET: "the" | "my"
+CLASSES: "classes"
+RESERVE: "reserve" | "book"
+CANCEL: "cancel"
+HELP: "help"
+GREET: "hello" | "hi" | "hey"
+
+ITEM: /[a-z0-9_]+/
+
+classes_question: WHAT MY CLASSES
+                | MY CLASSES
+
+reserve_command: RESERVE DET ITEM
+               | RESERVE ITEM
+
+cancel_command: CANCEL DET ITEM
+              | CANCEL ITEM
+
+help_question: HELP
+greeting: GREET
