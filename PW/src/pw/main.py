@@ -1,9 +1,9 @@
 # =======================================================================
 #                                  IMPORTS
 # =======================================================================
-from admin import admin_menu
-from chatbot import run_chat
-from database import get_user, populate_db, prepare_db
+from services.admin import admin_menu
+from services.chatbot import run_chat
+from core.database import get_user, populate_db, prepare_db
 
 # =======================================================================
 #                                  MAIN

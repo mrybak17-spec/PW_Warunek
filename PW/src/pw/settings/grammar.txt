@@ -16,7 +16,7 @@ DET: "the" | "my"
 CLASSES: "classes"
 RESERVE: "reserve" | "book"
 CANCEL: "cancel"
-HELP: "help"
+HELP: "help" | "what can you do"
 GREET: "hello" | "hi" | "hey"
 
 ITEM: /[a-z0-9_]+/

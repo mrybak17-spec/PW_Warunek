@@ -5,7 +5,7 @@ from datetime import datetime
 
 from sqlalchemy.engine.base import Engine
 
-from database import (
+from core.database import (
     User,
     add_class,
     add_user,
